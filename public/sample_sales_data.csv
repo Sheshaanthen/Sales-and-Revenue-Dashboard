@@ -1,0 +1,29 @@
+Date,Product,Category,Region,Quantity,UnitPrice,Revenue,Profit
+2026-01-05,Nexus X1,Electronics,North America,45,299,13455,4036
+2026-01-12,Cloud Pro,Software,Europe,120,99,11880,7128
+2026-01-18,DataSync,Software,Asia,85,149,12665,6332
+2026-01-25,CyberShield,Hardware,North America,30,399,11970,3591
+2026-02-02,Quantum CPU,Electronics,Europe,22,549,12078,3623
+2026-02-10,Nexus X1,Electronics,Asia,60,299,17940,5382
+2026-02-17,Cloud Pro,Software,North America,200,99,19800,11880
+2026-02-24,DataSync,Software,Europe,95,149,14155,7077
+2026-03-03,CyberShield,Hardware,Asia,40,399,15960,4788
+2026-03-10,Quantum CPU,Electronics,North America,35,549,19215,5764
+2026-03-18,Nexus X1,Electronics,Europe,70,299,20930,6279
+2026-03-25,Cloud Pro,Software,Asia,150,99,14850,8910
+2026-04-01,DataSync,Software,North America,110,149,16390,8195
+2026-04-08,CyberShield,Hardware,Europe,55,399,21945,6583
+2026-04-15,Quantum CPU,Electronics,Asia,28,549,15372,4611
+2026-04-22,Nexus X1,Electronics,North America,80,299,23920,7176
+2026-05-01,Cloud Pro,Software,Europe,180,99,17820,10692
+2026-05-10,DataSync,Software,Asia,100,149,14900,7450
+2026-05-18,CyberShield,Hardware,North America,65,399,25935,7780
+2026-05-25,Quantum CPU,Electronics,Europe,40,549,21960,6588
+2026-06-02,Nexus X1,Electronics,Asia,90,299,26910,8073
+2026-06-10,Cloud Pro,Software,North America,220,99,21780,13068
+2026-06-17,DataSync,Software,Europe,130,149,19370,9685
+2026-06-25,CyberShield,Hardware,Asia,50,399,19950,5985
+2026-07-03,Quantum CPU,Electronics,North America,45,549,24705,7411
+2026-07-12,Nexus X1,Electronics,Europe,100,299,29900,8970
+2026-07-20,Cloud Pro,Software,Asia,190,99,18810,11286
+2026-07-28,DataSync,Software,North America,140,149,20860,10430
